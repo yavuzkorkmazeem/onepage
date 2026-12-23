@@ -31,6 +31,8 @@ The goal was to build a small end-to-end delivery chain by hand:
 - Deploy merged changes to the server automatically, using a scheduled pull.
 - Practice day-to-day system administration tasks such as access log analysis and shell scripting.
 
+This project was built as an exercise in the Aytitech DevOps Bootcamp. The website is a pre-built template provided for the exercise. The server setup, configuration, deployment script and Git workflow were implemented by me.
+
 ## Architecture
 
 ```mermaid
