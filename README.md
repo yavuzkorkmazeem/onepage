@@ -23,15 +23,14 @@ A static one-page portfolio website hosted on a self-managed AWS EC2 instance, w
 
 ## Project Overview
 
-The goal was to build a small end-to-end delivery chain by hand:
+This project was built as an exercise in the Aytitech DevOps Bootcamp. The website is a pre-built template provided for the exercise. The server setup, configuration, deployment script and Git workflow were implemented by me.
 
+The goal was to build a small end-to-end delivery chain by hand:
 - Provision and configure a Linux server on AWS.
 - Serve a static website with Apache HTTP Server from a dedicated EBS volume.
 - Protect the `main` branch so that changes require a reviewed pull request.
 - Deploy merged changes to the server automatically, using a scheduled pull.
 - Practice day-to-day system administration tasks such as access log analysis and shell scripting.
-
-This project was built as an exercise in the Aytitech DevOps Bootcamp. The website is a pre-built template provided for the exercise. The server setup, configuration, deployment script and Git workflow were implemented by me.
 
 ## Architecture
 
